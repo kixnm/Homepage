@@ -141,14 +141,84 @@ nav a:hover{
 /* Layout */
 .hero{
   position: relative;
-  min-height: 180px;
+  min-height: 200px;
   margin-top:22px;
   overflow: hidden;
   display:flex;
   align-items:flex-end;
 }
+.hero__inner{
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px 24px;
+}
+.hero__title-row{
+  display:flex;
+  align-items:center;
+  gap:18px;
+  flex-wrap:wrap;
+}
+.hero__title-logo{
+  /* サイズを縦横2倍に拡大 */
+  max-height:112px;
+  max-width:420px;
+  width:auto;
+  display:block;
+  filter:brightness(1.05);
+}
+.hero__title-text{
+  min-width:220px;
+}
+.hero__title{
+  margin:0;
+  font-size:34px;
+  line-height:1.15;
+}
+.hero__subtitle{
+  margin:8px 0 0;
+  font-size:18px;
+  color:var(--text);
+  opacity:.88;
+}
+.venue-support{
+  padding: 18px 0 24px;
+}
+.venue-support__inner{
+  max-width:var(--max);
+  margin:0 auto;
+  padding:0 18px;
+  border-top:1px solid rgba(255,255,255,.10);
+}
+.venue-support__label{
+  margin:0 0 10px;
+  font-size:13px;
+  color:var(--muted);
+  text-transform: uppercase;
+  letter-spacing:.16em;
+}
+.venue-support__logo{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+}
+.venue-support__logo img{
+  max-width:320px;
+  width:100%;
+  height:auto;
+  display:block;
+}
+.venue-support__text{
+  margin:0;
+  font-size:18px;
+  font-weight:700;
+}
 @media (max-width: 860px){
   .hero{grid-template-columns: 1fr}
+  .hero__title-row{justify-content:center;}
+  .hero__title-text{min-width:180px; text-align:center;}
 }
 
 .grid-2{
@@ -413,7 +483,7 @@ footer{
   max-width: var(--max);
   width: 100%;
   margin: 0 auto;
-  padding: 0 18px 16px;
+  padding: 0 18px 10px;
 }
 
 .hero__bg{
@@ -431,7 +501,7 @@ footer{
 
 @media (max-width: 860px){
   .hero__inner{
-    padding: 0 18px 20px;
+    padding: 0 18px 10px;
   }
 }
 
