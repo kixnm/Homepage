@@ -163,8 +163,8 @@ nav a:hover{
 }
 .hero__title-logo{
   /* サイズを縦横2倍に拡大 */
-  max-height:112px;
-  max-width:420px;
+  max-height:68px;
+  max-width:260px;
   width:auto;
   display:block;
   filter:brightness(1.05);
