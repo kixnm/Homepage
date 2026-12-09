@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>ページが見つかりません｜応用地域経済学ワークショップ AREW</title>
+  <script>
+    // 旧URL（2026_home.html, past_workshop/2025/2025_Access.html など）を
+    // 新URL（workshop/2026/home.html など）へ転送する
+    (function () {
+      var p = location.pathname;
+      var re = /(?:past_workshop\/\d{4}\/)?(\d{4})_(home|Access|application|program|admin)\.html$/;
+      if (re.test(p)) {
+        location.replace(p.replace(re, function (_, y, name) {
+          return 'workshop/' + y + '/' + name.toLowerCase() + '.html';
+        }) + location.search + location.hash);
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/Homepage/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="section">
+      <h1>ページが見つかりません</h1>
+      <p>お探しのページは移動または削除された可能性があります。</p>
+      <p><a href="/Homepage/">トップページへ</a></p>
+    </section>
+  </main>
+</body>
+</html>
